@@ -1,0 +1,6 @@
+{
+  "name": "Pranata Humas — Analisis Pengaruh Influencer",
+  "description": "Aplikasi web kehumasan untuk skrining, analisis skor pengaruh, klasifikasi tier, pemantauan kampanye, dan pelaporan akhir kolaborasi influencer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
